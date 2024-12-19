@@ -10,7 +10,7 @@ Ce script Python permet d'effectuer un traceroute sur une cible donnée, en util
 
 ## Vidéo de démonstration
 
-la vidéo se trouve [ici](tp07.py)
+la vidéo se trouve [ici](https://github.com/seignif/dev-2-tp06/blob/main/videotp6.mkv)
 
 ## Utilisation de l'IA
 Ce script n'implique pas directement l'utilisation d'IA générative. Cependant, pour sa conception, j'ai utilisé un modèle d'IA pour générer des explications sur le code et pour m'aider à rédiger la documentation associée.
